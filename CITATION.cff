@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: >-
+  If you use this baseline system or benchmark in your research, please cite
+  the paper listed in preferred-citation.
+type: software
+title: "Zero resource code-switched speech challenge"
+authors:
+  - name: "cs_zs_baseline contributors"
+repository-code: "https://github.com/nobel861017/cs_zs_baseline"
+url: "https://github.com/nobel861017/cs_zs_baseline"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Zero Resource Code-Switched Speech Benchmark Using Speech Utterance Pairs
+    for Multiple Spoken Languages
+  authors:
+    - family-names: Huang
+      given-names: Kuan-Po
+    - family-names: Yang
+      given-names: Chih-Kai
+    - family-names: Fu
+      given-names: Yu-Kuan
+    - family-names: Dunbar
+      given-names: Ewan
+    - family-names: Lee
+      given-names: Hung-Yi
+  collection-title: >-
+    ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and
+    Signal Processing (ICASSP)
+  year: 2024
+  start: 10006
+  end: 10010
+  doi: "10.1109/ICASSP48485.2024.10446737"
